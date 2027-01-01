@@ -39,11 +39,11 @@
     "esbuild": "*"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.4",
-    "@stagelint/stagelint": "^0.2.2",
-    "@types/node": "^24.19.2",
+    "@biomejs/biome": "^2.6.12",
+    "@stagelint/stagelint": "^0.2.4",
+    "@types/node": "^24.19.5",
     "esbuild": "^0.28.2",
-    "tsdown": "0.23.4",
-    "typescript": "^7.0.2"
+    "tsdown": "0.23.13",
+    "typescript": "^7.1.2"
   }
 }
